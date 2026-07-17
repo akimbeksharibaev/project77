@@ -1,0 +1,200 @@
+[
+  {
+    "model": "certificates.group",
+    "pk": 1,
+    "fields": {
+      "name": "1A",
+      "level": "1",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 2,
+    "fields": {
+      "name": "1B",
+      "level": "1",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 3,
+    "fields": {
+      "name": "1C",
+      "level": "1",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 4,
+    "fields": {
+      "name": "1D",
+      "level": "1",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 5,
+    "fields": {
+      "name": "1E",
+      "level": "1",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 6,
+    "fields": {
+      "name": "1F",
+      "level": "1",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 7,
+    "fields": {
+      "name": "1G",
+      "level": "1",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 8,
+    "fields": {
+      "name": "1H",
+      "level": "1",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 9,
+    "fields": {
+      "name": "1I",
+      "level": "1",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 10,
+    "fields": {
+      "name": "2A",
+      "level": "2",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 11,
+    "fields": {
+      "name": "2B",
+      "level": "2",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 12,
+    "fields": {
+      "name": "2C",
+      "level": "2",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 13,
+    "fields": {
+      "name": "2D",
+      "level": "2",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 14,
+    "fields": {
+      "name": "2E",
+      "level": "2",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 15,
+    "fields": {
+      "name": "2F",
+      "level": "2",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 16,
+    "fields": {
+      "name": "2G",
+      "level": "2",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 17,
+    "fields": {
+      "name": "2H",
+      "level": "2",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.group",
+    "pk": 18,
+    "fields": {
+      "name": "2I",
+      "level": "2",
+      "total_students": 27,
+      "teacher_name": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  }
+]

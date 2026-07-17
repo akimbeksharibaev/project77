@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="card p-4" style="max-width: 600px;">
+    <h3>{{ certificate.get_full_name }}</h3>
+    <p class="text-secondary">{{ certificate.subject.name }} — {{ certificate.group.name }}</p>
+    <p>Score: <strong>{{ certificate.score_ball }}</strong> (<span style="color:{{ certificate.get_color_code }}">{{ certificate.get_grade }}</span>)</p>
+    <p>Earned: {{ certificate.earned_month }}</p>
+    <p>{{ certificate.description }}</p>
+    <a href="{% url 'certificates:list' %}" class="btn btn-outline-secondary">Back</a>
+</div>
+{% endblock %}

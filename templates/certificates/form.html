@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2 class="mb-4">{{ title }}</h2>
+<div class="card p-4" style="max-width: 700px;">
+    <form method="post">
+        {% csrf_token %}
+        <div class="row g-3">
+            <div class="col-md-6"><label class="form-label">First name</label>{{ form.student_first_name }}</div>
+            <div class="col-md-6"><label class="form-label">Last name</label>{{ form.student_last_name }}</div>
+            <div class="col-md-6"><label class="form-label">Student ID</label>{{ form.student_id }}</div>
+            <div class="col-md-6"><label class="form-label">Group</label>{{ form.group }}</div>
+            <div class="col-md-6"><label class="form-label">Subject</label>{{ form.subject }}</div>
+            <div class="col-md-6"><label class="form-label">Level</label>{{ form.level }}</div>
+            <div class="col-md-6"><label class="form-label">Score</label>{{ form.score_ball }}</div>
+            <div class="col-md-6"><label class="form-label">Earned month</label>{{ form.earned_month }}</div>
+            <div class="col-12 form-check">{{ form.show_on_main_page }}<label class="form-check-label">Show on main page</label></div>
+            <div class="col-12"><label class="form-label">Description</label>{{ form.description }}</div>
+        </div>
+        <button type="submit" class="btn btn-primary mt-4">Save</button>
+        <a href="{% url 'certificates:list' %}" class="btn btn-outline-secondary mt-4">Cancel</a>
+    </form>
+</div>
+{% endblock %}

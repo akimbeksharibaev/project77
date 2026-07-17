@@ -1,0 +1,16 @@
+:root {
+    --primary-blue: #1976D2;
+    --primary-teal: #0097A7;
+    --dashboard-bg: #FAFAFA;
+    --card-bg: #FFFFFF;
+    --text-primary: #212121;
+    --text-secondary: #757575;
+    --border-color: #E0E0E0;
+}
+body { background: var(--dashboard-bg); color: var(--text-primary); font-family: 'Segoe UI', Roboto, sans-serif; }
+.card { border: 1px solid var(--border-color); border-radius: 12px; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.08); }
+.btn { border-radius: 8px; transition: transform 0.2s ease; }
+.btn:hover { transform: translateY(-2px); }
+.kpi-card { border-left: 4px solid var(--primary-blue); }
+.navbar-brand { letter-spacing: -0.5px; }

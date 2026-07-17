@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2 class="mb-4">Dashboard</h2>
+<div class="row g-3 mb-4">
+    <div class="col-md-3"><div class="card kpi-card p-3"><div class="text-secondary small">Total Certificates</div><div class="fs-2 fw-bold">{{ total_certificates }}</div></div></div>
+    <div class="col-md-3"><div class="card kpi-card p-3"><div class="text-secondary small">This Month</div><div class="fs-2 fw-bold">{{ this_month_count }}</div></div></div>
+    <div class="col-md-3"><div class="card kpi-card p-3"><div class="text-secondary small">Average Score</div><div class="fs-2 fw-bold">{{ average_score|floatformat:1 }}</div></div></div>
+    <div class="col-md-3"><div class="card kpi-card p-3"><div class="text-secondary small">Subjects</div><div class="fs-2 fw-bold">{{ by_subject|length }}</div></div></div>
+</div>
+
+<div class="row g-3">
+    <div class="col-md-6">
+        <div class="card p-3">
+            <h5>By Subject</h5>
+            <canvas id="subjectChart"></canvas>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card p-3">
+            <h5>Recent Certificates</h5>
+            <table class="table table-sm">
+                <thead><tr><th>Student</th><th>Subject</th><th>Score</th></tr></thead>
+                <tbody>
+                {% for c in recent %}
+                    <tr><td>{{ c.get_full_name }}</td><td>{{ c.subject.name }}</td><td>{{ c.score_ball }}</td></tr>
+                {% empty %}
+                    <tr><td colspan="3" class="text-secondary">No certificates yet.</td></tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+const ctx = document.getElementById('subjectChart');
+new Chart(ctx, {
+    type: 'bar',
+    data: {
+        labels: [{% for s in by_subject %}'{{ s.subject__name }}',{% endfor %}],
+        datasets: [{
+            label: 'Certificates',
+            data: [{% for s in by_subject %}{{ s.count }},{% endfor %}],
+            backgroundColor: [{% for s in by_subject %}'{{ s.subject__color_code }}',{% endfor %}],
+        }]
+    },
+    options: { responsive: true }
+});
+</script>
+{% endblock %}

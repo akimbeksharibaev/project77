@@ -1,0 +1,57 @@
+[
+  {
+    "model": "certificates.subject",
+    "pk": 1,
+    "fields": {
+      "name": "English",
+      "slug": "english",
+      "color_code": "#42A5F5",
+      "description": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.subject",
+    "pk": 2,
+    "fields": {
+      "name": "Russian",
+      "slug": "russian",
+      "color_code": "#66BB6A",
+      "description": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.subject",
+    "pk": 3,
+    "fields": {
+      "name": "Uzbek",
+      "slug": "uzbek",
+      "color_code": "#FFA726",
+      "description": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.subject",
+    "pk": 4,
+    "fields": {
+      "name": "History",
+      "slug": "history",
+      "color_code": "#AB47BC",
+      "description": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "certificates.subject",
+    "pk": 5,
+    "fields": {
+      "name": "Math",
+      "slug": "math",
+      "color_code": "#E8742F",
+      "description": "",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  }
+]
